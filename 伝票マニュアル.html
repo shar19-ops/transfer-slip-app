@@ -286,6 +286,7 @@
     <p class="toc-title">目次</p>
     <ul class="toc-list">
       <li><a class="toc-item" href="#top" style="padding-left:10px;"><span class="toc-sub" style="margin:0;">はじめに・共通操作</span></a></li>
+      <li><a class="toc-item" href="#install" style="padding-left:10px;"><span class="toc-sub" style="margin:0;">インストール（ダブルクリックで開く）</span></a></li>
       <li>
         <a class="toc-item" href="#general">
           <span class="toc-tab" style="background:var(--app-blue);"></span>
@@ -314,7 +315,7 @@
       <h1>支払伝票・振替伝票 かんたんマニュアル</h1>
       <p>3種類の伝票アプリの入力手順をまとめた簡易マニュアルです。左の目次から該当する伝票を選ぶと、その説明にジャンプします。まずどの伝票を使えばよいか迷ったときは、下の一覧を確認してください。</p>
       <div class="cover-meta">
-        <span>最終更新: 2026-07-20</span>
+        <span>最終更新: 2026-12-08</span>
         <span>対象: 一般管理費支払伝票 v3 / 支払伝票（未成工事用）/ 振替伝票</span>
       </div>
     </div>
@@ -340,6 +341,47 @@
         <dt style="grid-column:1/-1;">🖨 印刷 / PDF出力</dt>
         <dd style="grid-column:1/-1;">入力内容をもとに帳票を組み立て、ブラウザの印刷ダイアログを開きます。そのまま印刷するか、印刷ダイアログの出力先（送信先）で「PDFに保存」を選ぶとPDFファイルとして保存できます。</dd>
       </dl>
+    </div>
+
+    <div class="common-box" id="install">
+      <h2>📲 インストール（保存ファイルをダブルクリックで開けるようにする）</h2>
+      <p style="font-size:13px; color:var(--ink-soft); margin:0 0 12px;">伝票アプリをパソコンに<strong>インストール</strong>しておくと、「保存」で作ったファイルを<strong>ダブルクリックするだけ</strong>でその伝票アプリが開き、続きから入力できます。インストールは伝票アプリごとに<strong>最初に1回だけ</strong>行います（パソコンごと・ブラウザごと）。インストールしなくても、これまでどおりブラウザで開いて使えます。</p>
+
+      <div class="warn"><strong>必ずインターネットのアドレスから開いてインストールしてください。</strong> アドレス欄が <span class="mono">https://shar19-ops.github.io/</span> で始まっていることを確認します。パソコンに保存したHTMLファイルを開いた場合（アドレス欄が「ファイル　C:/…」）はインストールできません。</div>
+
+      <ul class="steps">
+        <li><strong>1.</strong> Microsoft Edge で、使う伝票アプリを開きます（各伝票の説明にあるアドレス、またはブックマークから）。</li>
+        <li><strong>2.</strong> 右上の「…」（設定など）→「アプリ」→「このサイトをアプリとしてインストール」を選びます。アドレス欄の右に「アプリを利用できます」のボタンが出ているときは、そこからでもインストールできます。</li>
+        <li><strong>3.</strong> 確認の画面で「インストール」を押します。伝票アプリが専用のウィンドウで開き、スタートメニューにも入ります。次からはスタートメニュー（またはタスクバーにピン留め）から起動できます。</li>
+        <li><strong>4.</strong> 保存ファイルをダブルクリックすると、その伝票アプリが開いて内容が表示されます。<strong>最初の1回だけ</strong>、ファイルを開いてよいかの確認が出るので、許可してください。</li>
+      </ul>
+
+      <div class="wrap-table">
+        <table class="fields">
+          <thead><tr><th>伝票アプリ</th><th>保存ファイルの拡張子</th></tr></thead>
+          <tbody>
+            <tr><td>一般管理費支払伝票</td><td class="mono">.yippan</td></tr>
+            <tr><td>支払伝票（未成工事用）</td><td class="mono">.yshiharai</td></tr>
+            <tr><td>振替伝票</td><td class="mono">.yfurikae</td></tr>
+            <tr><td>支払伝票（定期券）</td><td class="mono">.yteiki</td></tr>
+            <tr><td>支払伝票（一般管理費・定期券）</td><td class="mono">.yteikiippan</td></tr>
+            <tr><td>入金伝票</td><td class="mono">.ynyukin</td></tr>
+            <tr><td>入金伝票（定期券・払戻）</td><td class="mono">.yteikinyukin</td></tr>
+            <tr><td>出張旅費伝票</td><td class="mono">.yshutcho</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="steps">
+        <li><strong>Google Chrome の場合</strong>：右上の「︙」→「キャスト、保存、共有」→「ページをアプリとしてインストール」（またはアドレス欄の右のインストールのボタン）。画面の言葉はブラウザの版によって少し違います。</li>
+        <li>ダブルクリックで開けるのは上の表の拡張子だけです。以前に保存した <span class="mono">.json</span> は、「📂 読み込む」か画面へのドラッグ＆ドロップで開いてください。</li>
+        <li>ダブルクリックで開くのは、その伝票アプリをインストールしているときだけです。使う伝票アプリはそれぞれインストールしてください。</li>
+        <li>伝票アプリをすでに開いているときは、今の画面にファイルが開きます（入力中の内容が置き換わるので、開く前に確認が出ます）。</li>
+        <li>以前からインストールしている場合も、伝票アプリを一度開けば使えるようになります。ダブルクリックで開かないときは、いったんアンインストールして入れ直してください。</li>
+        <li>インストールしたあとも、伝票アプリは自動で最新の版になります（入れ直しは不要）。</li>
+        <li>インストールできないときは、会社のパソコンの設定で止められている可能性があります。インストールしなくても、「📂 読み込む」かドラッグ＆ドロップで使えます。</li>
+        <li>削除するときは、伝票アプリのウィンドウの右上の「…」から「アンインストール」を選びます（Windows の「設定」→「アプリ」からも削除できます）。</li>
+      </ul>
     </div>
 
     <!-- ══════════════════════════ 一般管理費支払伝票 ══════════════════════════ -->
